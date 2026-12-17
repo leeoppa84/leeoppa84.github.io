@@ -8,4 +8,7 @@ User-agent: Google-Extended
 Disallow: /portfolio/
 
 User-agent: Googlebot-Image
-Disallow: /portfolio/assets/muje/
+Disallow: /portfolio/
+
+User-agent: *
+Disallow: /portfolio/
